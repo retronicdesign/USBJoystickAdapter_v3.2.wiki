@@ -51,7 +51,11 @@ Please see our [binary section](https://github.com/retronicdesign/USBJoystickAda
 # Mr.Switcher flash software
 Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/releases/download/v1.0/MrSwitcher.exe)
 
-![Mr Switcher](https://user-images.githubusercontent.com/18539931/209214649-65bd6397-d0e9-4c7b-8d2b-489b6db2d548.jpg)
+Mr.Switcher is a simple flashing software that permits to change the USB Joystick Adapter functionality in few clicks. It is backward compatible with older version of the adapter (v2.0 through v3.2). Please note that there is two way of operating this software, depending on the adapter version you own.
+
+Note that v2.1 firmware versions are available to download on the Retronic Design's [website](https://www.retronicdesign.com/en/download-firmware-2-x-legacy/). 
+
+If you own an old 1.0 version, you *cannot* reflash your adapter.
 
 # How to change the adapter functionality using Mr.Switcher
 
