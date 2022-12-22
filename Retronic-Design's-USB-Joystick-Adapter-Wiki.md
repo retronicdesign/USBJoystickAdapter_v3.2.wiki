@@ -55,7 +55,7 @@ Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/release
 
 # How to change the adapter functionality using Mr.Switcher
 
-*For v3.0, v3.1 and v3.2 adapters
+## For v3.0, v3.1 and v3.2 adapters
 
 - Download hex file for the controller you want to use from the [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases)
 - Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/releases/download/v1.0/MrSwitcher.exe) tool.
@@ -73,20 +73,27 @@ Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/release
 
 ![image](https://user-images.githubusercontent.com/18539931/209240358-c26aa830-20d1-4497-a409-823e0d1a054b.png)
 
-Connect your controller in your USB joystick adapter, while leaving it disconnected from your PC USB port.
-Press and maintain the fire button (red button on CD32 joypad, left Amiga mouse button or button A on Sega Genesis). Keep this pressed until the end of this procedure.
+## For v2.0 adapters
 
-Connect the adapter in the USB port of your PC. A device called “HID boot” should appear.
-Start Mr.Switcher USB flash tool.
+Note: You must own an Atari, C64, Amiga, CD32, ColecoVision, MSX, Amstrad CPC or Sega, Sega Genesis joystick. *If you don’t possess a controller like theses, you can still short circuit pin 6 and 8 of the D-Sub 9. This will simulate the fire button*.
 
-If you see “HIDBoot” in the list box, you’re good. Else, click “re-Scan”.
-Once your adapter is showing, click on “select…”  button.
-This will open a file selection menu. Choose your desired firmware .hex that you want to program. Click “open”.
-Once back in the main screen, click on “SWITCH!”  to program the new firmware into your adapter.
-Once programmed, your adapter is ready.
-Release the fire button and disconnect the adapter from the USB port. Wait until the PC detects the USB disconnection.
-Plug the adapter back in. It should be now detected as your new device.
+- Connect your controller in your USB joystick adapter, while leaving it disconnected from your PC USB port.
+- Press and maintain the fire button (red button on CD32 joypad, left Amiga mouse button or button A on Sega Genesis). *Keep this pressed until the end of this procedure*.
 
+![image](https://user-images.githubusercontent.com/18539931/209240752-e228674b-178f-4bd2-8fac-63dec7307374.png)
 
-You must own a v3.0 or later USB adapter to perform this upgrade.
-You must own an Atari, C64, Amiga, CD32, ColecoVision, MSX, Amstrad CPC or Sega, Sega Genesis joystick. **If you don’t possess a controller like theses, you can still short circuit pin 6 and 8 of the DB9. This will simulate the fire button.
+- Connect the adapter in the USB port of your PC. A device called “HID boot” should appear.
+- Start Mr.Switcher USB flash tool.
+- If you see “HIDBoot” in the list box, you’re good. Else, click “re-Scan”.
+
+![image](https://user-images.githubusercontent.com/18539931/209240286-8cf788d6-725c-46c6-ae62-fbc3b66e8c59.png)
+
+- Once your adapter is showing, click on “select…”  button.
+- This will open a file selection menu. Choose your desired firmware .hex that you want to program. Click “open”.
+- Once back in the main screen, click on “SWITCH!”  to program the new firmware into your adapter.
+- Once programmed, it will show "Done!" atop of the process bar. Your adapter is ready!
+
+![image](https://user-images.githubusercontent.com/18539931/209240358-c26aa830-20d1-4497-a409-823e0d1a054b.png)
+
+- Release the fire button and disconnect the adapter from the USB port. Wait until the PC detects the USB disconnection.
+- Plug the adapter back in. It should be now detected as your new device.
