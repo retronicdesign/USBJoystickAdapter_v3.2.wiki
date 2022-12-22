@@ -3,6 +3,10 @@ Retronic Design's USB Joystick Adapter have been created with maximum compatibil
 
 All firmwares were developped using the [V-USB library ](https://www.obdev.at/products/vusb/index.html)from Objective Developpement under public (GNU) license.
 
+# Principle of operation
+The USB joystick adapter can support a wide veriety of joystick, joypad, mouses, trackballs, paddles or even dance pads, as long as it uses a D-SUB 9 plug.
+To change the functionality of the adapter, it can be reconfigured using a simple flash utility (Mr.Switcher) to push the new firmware into the adapter.  This can be reverted at anytime using the same utility.
+
 # Supported devices  
 Please see our [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases) to download .HEX files to flash your adapters with proper functionality.
 - 3DO joypad
