@@ -4,7 +4,7 @@ Retronic Design's USB Joystick Adapter have been created with maximum compatibil
 All firmwares were developped using the [V-USB library ](https://www.obdev.at/products/vusb/index.html)from Objective Developpement under public (GNU) license.
 
 # Supported devices  
-Please see our [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases) to download usable compiled code (.HEX) to flash your adapters.
+Please see our [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases) to download .HEX files to flash your adapters with proper functionality.
 - 3DO joypad
 - Amiga Mouse
 - Amstrad CPC joysticks
