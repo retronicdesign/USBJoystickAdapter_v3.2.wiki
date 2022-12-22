@@ -48,8 +48,44 @@ Please see our [binary section](https://github.com/retronicdesign/USBJoystickAda
 - Vectrex joystick
 - ZX Spectrum interface2 joystick
 
-# Mr.Switcher flashing software
+# Mr.Switcher flash software
 Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/releases/download/v1.0/MrSwitcher.exe)
 
 ![Mr Switcher](https://user-images.githubusercontent.com/18539931/209214649-65bd6397-d0e9-4c7b-8d2b-489b6db2d548.jpg)
 
+# How to change the adapter functionality using Mr.Switcher
+
+
+- For v3.0, v3.1 and v3.2 adapters
+
+1- Download hex file for the controller you want to use from the [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases)
+2- Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/releases/download/v1.0/MrSwitcher.exe) tool.
+3- Put everything in a local directory.
+
+4- Connect your controller in your USB joystick adapter and the joystick adapter in the PC USB port.
+5- Start Mr.Switcher USB flash tool.
+
+6- If your adapter does not show in the list box, click on “Re-Scan” 
+7- Once your adapter is showing, click on “Select…” button.
+8- This will open a file selection menu. Choose your desired firmware .HEX that you want to program. Click “open”.
+9- Once back in the main screen, click on “SWITCH!” to program the new firmware into your adapter.
+Once programmed, it will show "Done!" atop of the process bar. Your adapter is ready!
+
+
+Connect your controller in your USB joystick adapter, while leaving it disconnected from your PC USB port.
+Press and maintain the fire button (red button on CD32 joypad, left Amiga mouse button or button A on Sega Genesis). Keep this pressed until the end of this procedure.
+
+Connect the adapter in the USB port of your PC. A device called “HID boot” should appear.
+Start Mr.Switcher USB flash tool.
+
+If you see “HIDBoot” in the list box, you’re good. Else, click “re-Scan”.
+Once your adapter is showing, click on “select…”  button.
+This will open a file selection menu. Choose your desired firmware .hex that you want to program. Click “open”.
+Once back in the main screen, click on “SWITCH!”  to program the new firmware into your adapter.
+Once programmed, your adapter is ready.
+Release the fire button and disconnect the adapter from the USB port. Wait until the PC detects the USB disconnection.
+Plug the adapter back in. It should be now detected as your new device.
+
+
+You must own a v3.0 or later USB adapter to perform this upgrade.
+You must own an Atari, C64, Amiga, CD32, ColecoVision, MSX, Amstrad CPC or Sega, Sega Genesis joystick. **If you don’t possess a controller like theses, you can still short circuit pin 6 and 8 of the DB9. This will simulate the fire button.
