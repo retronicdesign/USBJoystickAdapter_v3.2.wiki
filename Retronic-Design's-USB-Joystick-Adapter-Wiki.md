@@ -59,7 +59,7 @@ If you own an old 1.0 version, you *cannot* reflash your adapter.
 
 # How to change the adapter functionality using Mr.Switcher
 
-## For v3.0, v3.1 and v3.2 adapters
+## For v3.x adapters
 
 - Download hex file for the controller you want to use from the [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases)
 - Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/releases/download/v1.0/MrSwitcher.exe) tool.
@@ -77,7 +77,7 @@ If you own an old 1.0 version, you *cannot* reflash your adapter.
 
 ![image](https://user-images.githubusercontent.com/18539931/209240358-c26aa830-20d1-4497-a409-823e0d1a054b.png)
 
-## For v2.0 adapters
+## For v2.x adapters
 
 Note: You must own an Atari, C64, Amiga, CD32, ColecoVision, MSX, Amstrad CPC or Sega, Sega Genesis joystick. *If you don’t possess a controller like theses, you can still short circuit pin 6 and 8 of the D-Sub 9. This will simulate the fire button*.
 
