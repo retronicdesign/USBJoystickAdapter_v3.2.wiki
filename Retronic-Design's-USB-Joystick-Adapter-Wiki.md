@@ -63,11 +63,15 @@ Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/release
 - Connect your controller in your USB joystick adapter and the joystick adapter in the PC USB port.
 - Start Mr.Switcher USB flash tool.
 - If your adapter does not show in the list box, click on “Re-Scan” 
+
+![image](https://user-images.githubusercontent.com/18539931/209240286-8cf788d6-725c-46c6-ae62-fbc3b66e8c59.png)
+
 - Once your adapter is showing, click on “Select…” button.
 - This will open a file selection menu. Choose your desired firmware .HEX that you want to program. Click “open”.
 - Once back in the main screen, click on “SWITCH!” to program the new firmware into your adapter.
 - Once programmed, it will show "Done!" atop of the process bar. Your adapter is ready!
 
+![image](https://user-images.githubusercontent.com/18539931/209240358-c26aa830-20d1-4497-a409-823e0d1a054b.png)
 
 Connect your controller in your USB joystick adapter, while leaving it disconnected from your PC USB port.
 Press and maintain the fire button (red button on CD32 joypad, left Amiga mouse button or button A on Sega Genesis). Keep this pressed until the end of this procedure.
