@@ -55,21 +55,18 @@ Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/release
 
 # How to change the adapter functionality using Mr.Switcher
 
+*For v3.0, v3.1 and v3.2 adapters
 
-- For v3.0, v3.1 and v3.2 adapters
-
-1- Download hex file for the controller you want to use from the [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases)
-2- Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/releases/download/v1.0/MrSwitcher.exe) tool.
-3- Put everything in a local directory.
-
-4- Connect your controller in your USB joystick adapter and the joystick adapter in the PC USB port.
-5- Start Mr.Switcher USB flash tool.
-
-6- If your adapter does not show in the list box, click on “Re-Scan” 
-7- Once your adapter is showing, click on “Select…” button.
-8- This will open a file selection menu. Choose your desired firmware .HEX that you want to program. Click “open”.
-9- Once back in the main screen, click on “SWITCH!” to program the new firmware into your adapter.
-Once programmed, it will show "Done!" atop of the process bar. Your adapter is ready!
+- Download hex file for the controller you want to use from the [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases)
+- Download [Mr.Switcher.exe](https://github.com/retronicdesign/Mr.Switcher/releases/download/v1.0/MrSwitcher.exe) tool.
+- Put everything in a local directory.
+- Connect your controller in your USB joystick adapter and the joystick adapter in the PC USB port.
+- Start Mr.Switcher USB flash tool.
+- If your adapter does not show in the list box, click on “Re-Scan” 
+- Once your adapter is showing, click on “Select…” button.
+- This will open a file selection menu. Choose your desired firmware .HEX that you want to program. Click “open”.
+- Once back in the main screen, click on “SWITCH!” to program the new firmware into your adapter.
+- Once programmed, it will show "Done!" atop of the process bar. Your adapter is ready!
 
 
 Connect your controller in your USB joystick adapter, while leaving it disconnected from your PC USB port.
