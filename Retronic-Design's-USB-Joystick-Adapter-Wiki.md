@@ -20,7 +20,7 @@ Please see our [binary section](https://github.com/retronicdesign/USBJoystickAda
 - Atari C64 Amiga joystick *for TheC64 mini and maxi
 - Atari C64 Amiga joystick *emulated keyboard and keypress for set-up boxes
 - Atari C64 joystick and paddle *combined
-- Atari C64 paddles
+- [Atari C64 paddles](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Atari-and-Commodore-64-paddles)
 - Atari CX22 trackball
 - Atari driving controller
 - Atari driving controller *as mouse
