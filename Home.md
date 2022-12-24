@@ -8,6 +8,9 @@ The USB joystick adapter can support a wide veriety of joystick, joypad, mouses,
 To change the functionality of the adapter, it can be reconfigured using a simple flash utility (Mr.Switcher) to push the new firmware into the adapter.  This can be reverted at anytime using the same utility. It can simply be invoked and self-programmed via USB.
 Note that the device cannot be "bricked" due to the bootloader lockdown. You are safe to proceed over and over!
 
+# Schematic of the adapter
+![USBJoystickAdapterSchematic_v3 2](https://user-images.githubusercontent.com/18539931/209212455-df1dc9a4-5eb0-40f1-a42c-67fb9a5d5afb.png)
+
 # Supported devices  
 Please see our [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases) to download .HEX files to flash your adapters with proper functionality.
 - 3DO joypad
