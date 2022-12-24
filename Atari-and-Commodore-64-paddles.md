@@ -8,4 +8,4 @@ Because paddles are analog controllers, they are read in a very different fashio
 ## Schematic of the paddle circuitry of the Atari 2600 (1976)
 ![image](https://user-images.githubusercontent.com/18539931/209449546-a9820116-e5d4-4a3b-9ba1-8d846d1ef2b9.png)
 
-If you look closely to our adapter's schematic, you'll see that we replicated this circuitry. This ensure that your hardware will react exactly as it was in 1976!
+If you look closely to our adapter's schematic, you'll see that we replicated this circuitry. This ensure that your hardware will react exactly as it was in 1976! Only difference is that we changed the RC value from 10 kilo ohm, 220 pico Farad to 1.8 kilo Ohm and 68 nano Farad. 
