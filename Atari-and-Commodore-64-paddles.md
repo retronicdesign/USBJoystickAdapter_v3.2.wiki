@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/18539931/209449451-48fbc8da-5057-491f-8848-10dcc14040e6.png)
+
 # Atari Paddles principle of operation
 Atari style paddles were used on Atari 2600 consoles and Commodore 64. There is a noticeable difference between these two models; Atari uses a 1 mega Ohm variable resistor while Commodore a 460 kilo Ohm.  This change the transfer curve to be read and thus different values has to be put in the firmware.
 
