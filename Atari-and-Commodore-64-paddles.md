@@ -37,7 +37,7 @@ You can try yourself a simulation on the [Falstad Circuit Simulator Applet](http
 
 ![image](https://user-images.githubusercontent.com/18539931/209576284-a146e3e6-ea14-427e-8d7e-f857ef17c3ff.png)
 
-## Schematic of the paddle circuitry of the Atari 2600 (1976)
+## Paddle circuitry schematic section of an Atari 2600 (1976)
 ![image](https://user-images.githubusercontent.com/18539931/209449546-a9820116-e5d4-4a3b-9ba1-8d846d1ef2b9.png)
 
 If you look closely to our adapter's schematic, you'll see that we replicated this circuitry. This ensure that your hardware will react exactly as it was in 1976! Only difference is that we changed the RC values from 10kΩ, 220pF to 1.8kΩ and 68nF. 
