@@ -9,15 +9,15 @@
 
 PIN | FUNCTION  
 -- | --
-1 | NC  
-2 | NC  
-3 | PADDLE 1 BUTTON  
-4 | PADDLE 2 BUTTON  
-5 | PADDLE 2 POT  
-6 | NC  
+1 | nc  
+2 | nc  
+3 | Paddle 1 Button  
+4 | Paddle 2 Button  
+5 | Paddle 2 Pot  
+6 | nc  
 7 | +5V  
-8 | GND  
-9 | PADDLE 1 POT  
+8 | Gnd  
+9 | Paddle 1 Pot  
 
 <figcaption role="textbox" aria-multiline="true" aria-label="Table caption text" class="block-editor-rich-text__editable wp-element-caption rich-text" contenteditable="true" style="box-sizing: border-box; color: rgb(102, 102, 102); font-size: 13px; text-align: left; font-family: Georgia, serif; margin-bottom: 1.625em; max-width: calc(100% - 18px); padding: 3px 0px 5px 40px; position: relative; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 300; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; white-space: pre-wrap; min-width: 1px;">﻿</figcaption><!--EndFragment-->
 </body>
