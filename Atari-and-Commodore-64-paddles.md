@@ -20,4 +20,5 @@ If you look closely to our adapter's schematic, you'll see that we replicated th
 
 ## Analog reading section of the adapter
 ![image](https://user-images.githubusercontent.com/18539931/209576630-c0d29be5-cdb4-4418-b73a-2fc429ea9a93.png)
+
 As you can see, pins 4, 5, 8 and 9 has a secondary RC section. These were added to support many type of paddles and analog joysticks that were once out there. Atari and C64 paddles uses pin 5 and 9 for controller 1 an 2 respectively.
