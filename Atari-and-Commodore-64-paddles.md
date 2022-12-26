@@ -7,7 +7,7 @@ Because paddles are analog controllers, they are read in a very different fashio
 
 ![image](https://user-images.githubusercontent.com/18539931/209574743-a3fddba1-ec88-4492-9086-89ecf09b61c8.png)
 
-You can try this yourself with the simulation on the [Falstad Circuit Simulator Applet](https://www.falstad.com/circuit/circuitjs.html?ctz=CQAgjCAMB0l3BWEAmALNVA2AnGbBmZZTVIyVEBAdksskoFMBaMMAKACcUrlxtf8CXnl70wADjhtkkbN15EKyHiHzkoITNHHNxq2HDDIwqMJgSYi40XTYBzeavXKB+TBshswVCoOH8QLAoRcHB4eChobGwEcLj4CAAlBgBnAEsUgBcAQwA7AGMGNgB3R0VHEM9USD1sdxk9VD0GjQh6T2y+BRqQOpQeuTAkFiQweNV9BONTc0tkazDwkq6VlxXPRNW0FGqUbfbA+nwPSIQ2TZnwKndL1ht6XaQDmDOAe0DNCgfZOSeDOGw1wsyCeKA++DYQA).
+You can try this yourself with the simulation on the [Falstad Circuit Simulator Applet](https://www.falstad.com/circuit/circuitjs.html?ctz=CQAgjCAMB0l3BWEAmALNVA2AnGbBmZZTVIyVEBAdksskoFMBaMMAKACcUrlxtf8CXnl70wADjhtkkbN15EKyHiHzkoITNHHNxq2HDDIwqMJgSYi40XTYBzeavXKB+TBshswVCoOH8QLAoRcHB4eChobGwEcLj4CAAlBgBnAEsUgBcAQwA7AGMGNgB3R0VHEM9USD1sdxk9VD0GjQh6T2y+BRqQOpQeuTAkFiQweNV9BONTc0tkazDwkq6VlxXPRNW0FGqUbfbA+nwPSIQ2TZnwKndL1ht6XaQDmDOAe0DNCgfZOSeDOGw1wsyCeKA++DYQA). Use the resistor slider to change the pot postion and hit "Reset" then "Start" buttons to see the charge time.
 
 ## Schematic of the paddle circuitry of the Atari 2600 (1976)
 ![image](https://user-images.githubusercontent.com/18539931/209449546-a9820116-e5d4-4a3b-9ba1-8d846d1ef2b9.png)
