@@ -1,5 +1,28 @@
 ![image](https://user-images.githubusercontent.com/18539931/209449451-48fbc8da-5057-491f-8848-10dcc14040e6.png)
 
+# Atari Paddles pinout
+![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
+
+<html>
+<body>
+<!--StartFragment-->
+
+PIN | FUNCTION |   |   |  
+-- | -- | -- | -- | --
+1 | NC |   |   |  
+2 | NC |   |   |  
+3 | PADDLE 1 BUTTON |   |   |  
+4 | PADDLE 2 BUTTON |   |   |  
+5 | PADDLE 2 POT |   |   |  
+6 | NC |   |   |  
+7 | +5V |   |   |  
+8 | GND |   |   |  
+9 | PADDLE 1 POT |   |   |  
+
+<figcaption role="textbox" aria-multiline="true" aria-label="Table caption text" class="block-editor-rich-text__editable wp-element-caption rich-text" contenteditable="true" style="box-sizing: border-box; color: rgb(102, 102, 102); font-size: 13px; text-align: left; font-family: Georgia, serif; margin-bottom: 1.625em; max-width: calc(100% - 18px); padding: 3px 0px 5px 40px; position: relative; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 300; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; white-space: pre-wrap; min-width: 1px;">﻿</figcaption><!--EndFragment-->
+</body>
+</html>	﻿
+
 # Atari Paddles principle of operation
 Atari style paddles were used on Atari 2600 consoles and Commodore 64. There is a noticeable difference between these two models; Atari uses a 1MΩ variable resistor while Commodore a 460kΩ.  This change the transfer curve to be read and thus different values has to be put in the firmware.
 
@@ -21,4 +44,5 @@ If you look closely to our adapter's schematic, you'll see that we replicated th
 ## Analog reading section of the adapter
 ![image](https://user-images.githubusercontent.com/18539931/209576630-c0d29be5-cdb4-4418-b73a-2fc429ea9a93.png)
 
-As you can see, pins 4, 5, 8 and 9 has a secondary RC section. These were added to support many type of paddles and analog joysticks that were once out there. Atari and C64 paddles uses pin 5 and 9 for controller 1 an 2 respectively.
+As you can see, pins 4, 5, 8 and 9 has a secondary RC section. These were added to support many type of paddles and analog joysticks that were once out there. Atari and C64 paddles uses pin 9 and 5 for controller 1 an 2 respectively.
+
