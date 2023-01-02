@@ -21,7 +21,7 @@ PIN | FUNCTION  
 </body>
 </html>
 
-## 3-button operation mode and Legacy
+## 3-button operation mode (with retro-compatibility)
 Sega Genesis gamepads comes in 3 or 6 buttons flavor. Method to read thoses controllers are different but retro-compatible. Our firmware can accept and auto-detect both type.
 
 When connected in a Sega Genesis, pin 7 (Select) is used to switch pin functions; 
