@@ -45,7 +45,7 @@ Please see our [binary section](https://github.com/retronicdesign/USBJoystickAda
 - MSX joypad
 - Odyssey2 controller
 - Redoctane DDR dance pad
-- Sega Genesis joypad *3 or 6 buttons
+- [Sega Genesis joypad *3 or 6 buttons](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Sega-Genesis-gamepads)
 - Sega Genesis joypad *3 or 6 buttons *TheC64 compatible
 - TI99-4-4a joystick
 - Vectrex joystick
