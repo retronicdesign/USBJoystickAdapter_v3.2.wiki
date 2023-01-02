@@ -17,7 +17,7 @@ Please see our [binary section](https://github.com/retronicdesign/USBJoystickAda
 - Amiga Mouse
 - Amstrad CPC joysticks
 - Apple2 joystick *with gender changer
-- Atari 7800 joystick
+- [Atari 7800 joystick](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Atari-7800-joystick)
 - Atari C64 Amiga joystick
 - Atari C64 Amiga joystick *for A500 mini
 - Atari C64 Amiga joystick *for TheC64 mini and maxi
