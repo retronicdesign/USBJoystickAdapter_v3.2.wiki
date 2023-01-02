@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/18539931/210283607-25184193-d3e0-4af4-8b45-a38376199f7d.png)
 
-Sega Genesis gamepads comes in 3 or 6 buttons flavor. Method to read thoses controllers are different but retro-compatible. Our firmware can accept and auto-detect both type.
+Sega Genesis (Mega Drive) gamepads comes in 3 or 6 buttons flavor. Method to read thoses controllers are different but retro-compatible. Our firmware can accept and auto-detect both type.
 
 # Sega Genesis gamepad pinout
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
