@@ -38,9 +38,9 @@ Please see our [binary section](https://github.com/retronicdesign/USBJoystickAda
 - Fairchild channel F controller
 - Famiclone joypad
 - FM Towns Marty joystick
-- Intellivision controller
-- Intellivision Flashback controller *Dollar General
-- Intellivision Flashback controller *AT Games
+- [Intellivision controller](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Intellivision-controllers)
+- [Intellivision Flashback controller *AT Games](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Intellivision-controllers)
+- [Intellivision Flashback controller *Dollar General](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Intellivision-controllers)
 - Mac mouse *with gender changer
 - MSX joypad
 - Odyssey2 controller
