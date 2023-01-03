@@ -26,8 +26,8 @@ PIN | FUNCTION  
 ## Principle of operation
 This controller is using a diode operated Gray code encoding of button inputs. This shrinks needed wires to 7 for a total of 18 inputs combinations. See schematic below. This is a cleaver way of building a simple IC free controller while limiting number of wires.
 
-- As an example, if you press pin `*` while appling a weak pull-up on pin 5 (green), you will see that same pin go low if you apply 0v to either pin 2 (red) or 4 (yellow). Pin 1,2,3 and 4 are constantly scanned by going from high to low while observing pin 5. Combination of trigger readed gives which button is pressed on the keypad. Arm button is also read during this phase.
-- To read the joystick section, ground is applied on pin 8 (grey) while weak pull-up is âpplied to pin 1,2,3 and 4.  If a direction is selected, it will make pin 1,2,3 or 4 to go low. During this phase, pin 5 (green) is disconnected (high-Z) to not interfere with direction reading. Fire button is also read during this phase.
+- As an example, if you press pin `*` while appling a weak pull-up on pin 5 (green), you will see that same pin go low if you apply a low state to either pin 2 (red) or 4 (yellow). Pin 1,2,3 and 4 are constantly scanned by going from high to low while observing pin 5. Combination of trigger readed gives which button is pressed on the keypad. Arm button is also read during this phase via pin 6 (blue).
+- To read the joystick section, a low state is applied on pin 8 (grey) while weak pull-up is applied to pin 1,2,3 and 4.  If a direction is selected, it will make pin 1,2,3 or 4 to go low. During this phase, pin 5 (green) is disconnected (high-Z) to not interfere with direction reading. Fire button is also read during this phase via pin 6 (blue).
 
 ## Schematic of a Coleco Vision controller
 ![image](https://user-images.githubusercontent.com/18539931/210285570-0ba91526-7285-4ba8-8bcd-4314bcf7ce86.png)
