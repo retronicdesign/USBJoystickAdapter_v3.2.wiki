@@ -24,7 +24,7 @@ PIN | FUNCTION  
 # Theory of operation
 The Commodore CD32 controller was intended for the CD32 game console released in the mid '90. This controller use a serial shifting method to read its extra buttons via existing pins/buttons of the standard Atari style controller pinout scheme. This is no surprise for Commodore to use this technique in order to be backward compatible with the Atari standard.  In fact, this controller would work on an Atari 2600/Commodore 64/Amiga using only its red button for trigger.
 
-This "modern" controller uses a serial shifting method to read its extra buttons. This method is invoked by clearing and starting the shift register via pin 5 (load/shift) high-low.  Then, pulse pin 6 (clock) low-to-high to shift button inputs through the serial data pin, pin 9.  Buttons are stored in a 8-bit register that reads as follow:
+This "modern" controller uses a serial shifting method to read its extra buttons, mostly like Nintendo did. This method is invoked by clearing and starting the shift register via pin 5 (load/shift) low-high-low.  Then, pulse pin 6 (clock) low-to-high to shift button inputs through the serial data pin 9.  Buttons are stored in an 8-bit register that reads as follow:
 <html>
 <body>
 <!--StartFragment-->
