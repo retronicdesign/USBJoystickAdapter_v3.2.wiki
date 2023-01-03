@@ -22,9 +22,9 @@ PIN | FUNCTION  
 </html>
 
 # Theory of operation
-When connected in an Amiga, C64 of even an Atari, this gamepade acts as a standard joystick. Red button is use. It is retro-compatible.
+The Commodore CD32 controller was intended for the CD32 game console released in the mid '90. This controller use a serial shifting method to read its extra buttons via existing pins/buttons of the standard Atari style controller pinout scheme. This is no surprise for Commodore to use this technique in order to be backward compatible with the Atari standard.  In fact, this controller would work on an Atari 2600/Commodore 64/Amiga using only its red button for trigger.
 
-But when conncted to a CD32, this controller use a serial shifting method to read its extra buttons. This method is invoked by clearing and starting the shift register via pin 5 (load/shift) low-high.  Then, pulse pin 6 (clock) to shift button inputs to the serial data pin, pin 9.  Buttons are stored in a 16-bit register. Reading is as follow:
+This "modern" controller uses a serial shifting method to read its extra buttons. This method is invoked by clearing and starting the shift register via pin 5 (load/shift) low-high.  Then, pulse pin 6 (clock) to shift button inputs to the serial data pin, pin 9.  Buttons are stored in a 16-bit register that reads as follow:
 <html>
 <body>
 <!--StartFragment-->
