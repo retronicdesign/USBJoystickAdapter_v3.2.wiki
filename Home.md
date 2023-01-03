@@ -33,8 +33,8 @@ Please see our [binary section](https://github.com/retronicdesign/USBJoystickAda
 - CD32 joypad
 - CD32 joypad *for A500 mini
 - Coleco Gemini controller
-- Coleco Flashback controller
-- Coleco Vision controller
+- [Coleco Flashback controller](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/ColecoVision-controllers)
+- [Coleco Vision controller](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/ColecoVision-controllers)
 - Fairchild channel F controller
 - Famiclone joypad
 - FM Towns Marty joystick
