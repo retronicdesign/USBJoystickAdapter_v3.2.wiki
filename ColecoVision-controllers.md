@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/18539931/210285524-12507467-5239-4ea0-8841-c1c88702ece4.png)
 
-## Pinout of Coleco Vision controllers
+## Pinout of ColecoVision controllers
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
 <html>
 <body>
@@ -21,7 +21,14 @@ PIN | FUNCTION  
 </body>
 </html>
 
-## Pinout of Coleco Vision Flashback controllers
+## Pinout of ColecoVision Flashback controllers
+
+## Principle of operation
+This controller is using a diode operated Gray code encoding of button inputs. This shrinks needed wires to 7 for a total of 18 inputs combinations. See schematic below. This is a cleaver way of building a simple IC free controller while limiting number of wires.
+
+- As an example, if you press pin `*` while appling a weak pull-up on pin 5 (green), you will see that same pin go low if you apply 0v to either pin 2 (red) or 4 (yellow). Pin 1,2,3 and 4 are constantly scanned by going from high to low while observing pin 5. Combination of trigger readed gives which button is pressed on the keypad. Arm button is also read during this phase.
+- To read the joystick section, ground is applied on pin 8 (grey) while weak pull-up is âpplied to pin 1,2,3 and 4.  If a direction is selected, it will make pin 1,2,3 or 4 to go low. During this phase, pin 5 (green) is disconnected (high-Z) to not interfere with direction reading. Fire button is also read during this phase.
+
 
 ## Schematic of a Coleco Vision controller
 ![image](https://user-images.githubusercontent.com/18539931/210285570-0ba91526-7285-4ba8-8bcd-4314bcf7ce86.png)
