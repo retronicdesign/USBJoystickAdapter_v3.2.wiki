@@ -14,9 +14,9 @@ PIN | FUNCTION  
 4 | Right/Keypad decoder Column 4 (yellow)  
 5 | Select sub-controller 2, active low (green)  
 6 | Fire button/Arm button (blue)  
-7 | Roller quadrature A  
+7 | nc  
 8 | Select sub-controller 1, active low (grey)  
-9 | Roller quadrature B  
+9 | nc  
 <figcaption role="textbox" aria-multiline="true" aria-label="Table caption text" class="block-editor-rich-text__editable wp-element-caption rich-text" contenteditable="true" style="box-sizing: border-box; color: rgb(102, 102, 102); font-size: 13px; text-align: left; font-family: Georgia, serif; margin-bottom: 1.625em; max-width: calc(100% - 18px); padding: 3px 0px 5px 40px; position: relative; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 300; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; white-space: pre-wrap; min-width: 1px;">﻿</figcaption><!--EndFragment-->
 </body>
 </html>
