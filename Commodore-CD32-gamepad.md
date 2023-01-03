@@ -45,7 +45,7 @@ BIT | FUNCTION  
 
 Reading sequence looks like this:
 ![image](https://user-images.githubusercontent.com/18539931/210291159-6725f49b-f140-4c9d-a720-563219228084.png)
-Note: Allow around 100μs for the 74LS157 to read a change of state on its inputs. 
+Note: Allow around 100μs for the 74LS165 to read a change of state on its inputs. 
 # Schematic of the gamepad
 ![image](https://user-images.githubusercontent.com/18539931/210289393-9fc9f821-b7da-41af-b60a-e29408fe7525.png)
 
