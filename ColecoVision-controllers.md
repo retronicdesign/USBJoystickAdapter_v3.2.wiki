@@ -29,14 +29,14 @@ PIN | FUNCTION  
 
 PIN | FUNCTION  
 -- | --
-1 | Select sub-controller 1, active low  
-2 | Up/Keypad decoder Column 1  
-3 | Select sub-controller 2, active low  
+1 | Select sub-controller 1, active low (grey)  
+2 | Up/Keypad decoder Column 1 (brown)  
+3 | Select sub-controller 2, active low (green)  
 4 | nc  
-5 | Down/Keypad decoder Column 2  
-6 | Left/Keypad decoder Column 3  
-7 | Right/Keypad decoder Column 4  
-8 | Fire button/Arm button  
+5 | Down/Keypad decoder Column 2 (red)  
+6 | Left/Keypad decoder Column 3 (orange)  
+7 | Right/Keypad decoder Column 4 (yellow)  
+8 | Fire button/Arm button (blue)  
 9 | nc  
 <figcaption role="textbox" aria-multiline="true" aria-label="Table caption text" class="block-editor-rich-text__editable wp-element-caption rich-text" contenteditable="true" style="box-sizing: border-box; color: rgb(102, 102, 102); font-size: 13px; text-align: left; font-family: Georgia, serif; margin-bottom: 1.625em; max-width: calc(100% - 18px); padding: 3px 0px 5px 40px; position: relative; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 300; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; white-space: pre-wrap; min-width: 1px;">﻿</figcaption><!--EndFragment-->
 </body>
