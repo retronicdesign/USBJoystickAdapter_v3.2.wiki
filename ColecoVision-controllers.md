@@ -48,5 +48,9 @@ This controller is using a diode operated Gray code encoding of button inputs. T
 - As an example, if you press pin `*` while appling a weak pull-up on pin 5 (green), you will see that same pin go low if you apply a low state to either pin 2 (red) or 4 (yellow). Pin 1,2,3 and 4 are constantly scanned by going from high to low while observing pin 5. Combination of trigger readed gives which button is pressed on the keypad. Arm button is also read during this phase via pin 6 (blue).
 - To read the joystick section, a low state is applied on pin 8 (grey) while weak pull-up is applied to pin 1,2,3 and 4.  If a direction is selected, it will make pin 1,2,3 or 4 to go low. During this phase, pin 5 (green) is disconnected (high-Z) to not interfere with direction reading. Fire button is also read during this phase via pin 6 (blue).
 
+## The Coleco Super Action controller and its extensions
+![image](https://user-images.githubusercontent.com/18539931/210288021-32a2b966-a185-4630-86a4-c24c566221ca.png)
+The Coleco Super Action controller added two buttons and a spinner to the original controller. Using pin 7 and pin 9 as a quadrature two-input A-B for the spinner and another combination of diodes for purple and blue triggers.  Note that on this controller, arm button is now yellow fire and fire button is red fire button.
+
 ## Schematic of a Coleco Vision controller
 ![image](https://user-images.githubusercontent.com/18539931/210285570-0ba91526-7285-4ba8-8bcd-4314bcf7ce86.png)
