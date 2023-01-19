@@ -82,7 +82,7 @@ There are two assemblies like this in a mouse, one for the horizontal and one fo
 
 ![image](https://user-images.githubusercontent.com/18539931/213562094-8bf4fc2d-da15-4114-960e-9ddb91724cd4.png)
 
-# Software decoding technique
+# Real-time software decoding technique
 To simplify and accelerate delta calculations in software, a 4x4 table is used:
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
