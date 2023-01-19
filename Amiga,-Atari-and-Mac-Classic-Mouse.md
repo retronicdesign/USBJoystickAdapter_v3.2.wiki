@@ -81,3 +81,85 @@ Let's note one sensor A and the other B. Because each are installed half the len
 There are two assemblies like this in a mouse, one for the horizontal and one for the vertical displacement of the ball. 
 
 ![image](https://user-images.githubusercontent.com/18539931/213562094-8bf4fc2d-da15-4114-960e-9ddb91724cd4.png)
+
+# Software decoding technique
+To simplify and accelerate delta calculations in software, a 4x4 table is used:
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Francis/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Francis/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:" ";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{text-align:center;
+	border:.5pt solid windowtext;}
+.xl64
+	{font-weight:700;
+	text-align:center;
+	border:.5pt solid windowtext;}
+-->
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+  | 0 | 1 | 2 | 3
+-- | -- | -- | -- | --
+0 | 0 | 1 | -1 | X
+1 | -1 | 0 | X | 1
+2 | 1 | X | 0 | -1
+3 | X | -1 | 1 | 0
+
+
+
+</body>
+
+</html>
+
+To use this state table, you have to combine A and B readings in a 2 bit value. LSB is A and MSB, B.
+Colums represent the actual value of the 2-bit readings while lines are the previous 2-bit reading state. For example, if you had A and B low (0) and you currently read A low and B high (2), delta displacement is -1. Note that X are impossible state change.
+
+Our software uses state change interrupts to trigger this table pointing routine. Result is obtained in minimal CPU cycles. We store the displacement in  delta accumulators so at the next USB polling, movements captured are transmitted to the host computer. Real-time capture combined with asychroneous data transmission.
+
