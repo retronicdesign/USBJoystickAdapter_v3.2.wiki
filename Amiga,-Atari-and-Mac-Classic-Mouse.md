@@ -68,4 +68,7 @@ PIN | FUNCTION  
 # Theory of operation
 Our D-SUB 9 joystick adapter can also operate as an HID standard mouse. These 3 mices despite their different pinouts have a common operation method. They all use rotary encoders output to feed the host computer their delta displacement horizontaly and vertically. 
 
+![image](https://user-images.githubusercontent.com/18539931/213548369-8909ab82-7183-408d-af56-d46187f586b9.png)
+![image](https://user-images.githubusercontent.com/18539931/213545526-3e4088c3-12ab-4e18-89d4-c7e064ba9bd6.png)
+
 
