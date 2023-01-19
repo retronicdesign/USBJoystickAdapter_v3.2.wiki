@@ -159,7 +159,7 @@ td
 </html>
 
 To use this state table, you have to combine A and B readings in a 2 bit value. LSB is A and MSB, B.
-Colums represent the actual value of the 2-bit readings while lines are the previous 2-bit reading state. For example, if you had A and B low (0) and you currently read A low and B high (2), delta displacement is -1. Note that X are impossible state change.
+Columns represent the actual value of the 2-bit readings while lines are the previous 2-bit reading state. For example, if you had A and B low (0) and you currently read A low and B high (2), delta displacement is -1. Note that X are impossible state change.
 
 Our software uses state change interrupts to trigger this table pointing routine. Result is obtained in minimal CPU cycles. We store the displacement in  delta accumulators so at the next USB polling, movements captured are transmitted to the host computer. Real-time capture combined with asychroneous data transmission.
 
