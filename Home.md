@@ -11,7 +11,8 @@ Note that the device cannot be "bricked" due to the bootloader lockdown. You are
 # Schematic of the adapter
 ![USBJoystickAdapterSchematic_v3 2](https://user-images.githubusercontent.com/18539931/209212455-df1dc9a4-5eb0-40f1-a42c-67fb9a5d5afb.png)
 
-# Supported devices  
+# Supported devices 
+Click on each of them to learn how we implemented them! 
 Please see our [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases) to download .HEX files to flash your adapters with proper functionality.
 - 3DO joypad
 - [Amiga Mouse](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Amiga,-Atari-and-Mac-Classic-Mouse)
