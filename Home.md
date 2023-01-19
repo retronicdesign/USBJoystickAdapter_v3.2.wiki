@@ -14,7 +14,7 @@ Note that the device cannot be "bricked" due to the bootloader lockdown. You are
 # Supported devices  
 Please see our [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases) to download .HEX files to flash your adapters with proper functionality.
 - 3DO joypad
-- Amiga Mouse
+- [Amiga Mouse](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Amiga,-Atari-and-Mac-Classic-Mouse)
 - Amstrad CPC joysticks
 - Apple2 joystick *with gender changer
 - [Atari 7800 joystick](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Atari-7800-joystick)
@@ -28,7 +28,7 @@ Please see our [binary section](https://github.com/retronicdesign/USBJoystickAda
 - Atari driving controller
 - Atari driving controller *as mouse
 - Atari Flashback joystick
-- Atari ST mouse
+- [Atari ST mouse](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Amiga,-Atari-and-Mac-Classic-Mouse)
 - Bally Astrocade joystick
 - [CD32 gamepad](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Commodore-CD32-gamepad)
 - CD32 gamepad *for A500 mini
@@ -41,7 +41,7 @@ Please see our [binary section](https://github.com/retronicdesign/USBJoystickAda
 - [Intellivision controller](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Intellivision-controllers)
 - [Intellivision Flashback controller *AT Games](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Intellivision-controllers)
 - [Intellivision Flashback controller *Dollar General](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Intellivision-controllers)
-- Mac mouse *with gender changer
+- [Mac Classic mouse](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Amiga,-Atari-and-Mac-Classic-Mouse) *with gender changer
 - MSX joypad
 - Odyssey2 controller
 - Redoctane DDR dance pad
