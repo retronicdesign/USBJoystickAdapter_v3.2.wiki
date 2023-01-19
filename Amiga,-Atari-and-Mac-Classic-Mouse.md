@@ -66,14 +66,18 @@ PIN | FUNCTION  
 *Need a D-SUB 9 gender changer to operate
 
 # Theory of operation
-Our D-SUB 9 joystick adapter can also operate as an HID standard mouse. These 3 mices despite their different pinouts have a common operation method. They all use rotary encoders output to feed the host computer their delta displacement horizontaly and vertically. 
+Our D-SUB 9 joystick adapter can also operate as an HID standard mouse. These 3 mices despite their different pinouts have a common operation method. They all use rotary encoder outputs to feed the host computer their delta displacement horizontaly and vertically from the ball movement. 
 
 Rotary encoders in their minimal configuration require 3 elements;
-* A rotating disk with holes punched at regular intervals on the outer edge
-* Two sensors (installed half the lenght of an hole from each other (90 degrees in phase)
-* Two light sources coupled with each sensor.
+* A rotating disk with slots punched at regular interval on the outer edge. Slots shoud be placed at an interval the same lenght as their opening size. (50% duty-cycle) The more the slots, higher will be the movement reading precision.
+* Two sensors (installed half the lenght of a slot from each other (90 degrees in phase)
+* Two light sources coupled with each sensor to "see" the slot opening.
+
+Let's note one sensor A and the other B. Because each are installed half the lenght from the other, first sensor to change its status will determine the direction the disk is rotating. To calculate displacement, each change in A and B gives 1/2 the lenght of a slot width. Sensibility can be adjusted via software to increment/decrement the delta displacement for each detected movement.
 
 ![image](https://user-images.githubusercontent.com/18539931/213548369-8909ab82-7183-408d-af56-d46187f586b9.png)
 ![image](https://user-images.githubusercontent.com/18539931/213545526-3e4088c3-12ab-4e18-89d4-c7e064ba9bd6.png)
 
+There are two assemblies like this in a mouse, one for the horizontal and one for the vertical displacement of the ball. 
 
+![image](https://user-images.githubusercontent.com/18539931/213562094-8bf4fc2d-da15-4114-960e-9ddb91724cd4.png)
