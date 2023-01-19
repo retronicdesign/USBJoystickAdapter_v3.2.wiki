@@ -66,6 +66,6 @@ PIN | FUNCTION  
 *Need a D-SUB 9 gender changer to operate
 
 # Theory of operation
-
+Our D-SUB 9 joystick adapter can also operate as an HID standard mouse. These 3 mices despite their different pinouts have a common operation method. They all use rotary encoders output to feed the host computer their delta displacement horizontaly and vertically. 
 
 
