@@ -73,7 +73,7 @@ Rotary encoders in their minimal configuration require 3 elements;
 * Two sensors (installed half the lenght of a slot from each other (90 degrees in phase)
 * Two light sources coupled with each sensor to "see" the slot opening.
 
-Let's note one sensor A and the other B. Because each are installed half the lenght of a slot from the other, first sensor to change its status will determine the direction the disk is rotating. To calculate displacement, each change in A and B gives 1/2 the lenght of a slot width. Sensibility can be adjusted via software to increment/decrement the delta displacement for each detected movement.
+Let's name one sensor A and the other one B. Because each are installed half the lenght of a slot from the other, first sensor to change its status will determine the direction the disk is rotating. To calculate displacement, each change in A and B gives 1/2 the lenght of a slot width. This is called a quadrature output. Note that sensibility can be adjusted via software to increment/decrement the delta displacement for each detected movement.
 
 ![image](https://user-images.githubusercontent.com/18539931/213548369-8909ab82-7183-408d-af56-d46187f586b9.png)
 ![image](https://user-images.githubusercontent.com/18539931/213545526-3e4088c3-12ab-4e18-89d4-c7e064ba9bd6.png)
