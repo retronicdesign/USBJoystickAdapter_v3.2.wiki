@@ -3,9 +3,6 @@
 ![image](https://user-images.githubusercontent.com/18539931/213539381-18a96590-e773-4923-aa97-b6b3194ca4d3.png)
 # Amiga Mouse pinout
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
-<html>
-<body>
-<!--StartFragment-->
 
 PIN | FUNCTION  
 -- | --
@@ -18,15 +15,9 @@ PIN | FUNCTION  
 7 | +5v  
 8 | Gnd  
 9 | Button 2 (R)  
-<figcaption role="textbox" aria-multiline="true" aria-label="Table caption text" class="block-editor-rich-text__editable wp-element-caption rich-text" contenteditable="true" style="box-sizing: border-box; color: rgb(102, 102, 102); font-size: 13px; text-align: left; font-family: Georgia, serif; margin-bottom: 1.625em; max-width: calc(100% - 18px); padding: 3px 0px 5px 40px; position: relative; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 300; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; white-space: pre-wrap; min-width: 1px;">﻿</figcaption><!--EndFragment-->
-</body>
-</html>
 
 # Atari Mouse pinout
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
-<html>
-<body>
-<!--StartFragment-->
 
 PIN | FUNCTION  
 -- | --
@@ -39,15 +30,9 @@ PIN | FUNCTION  
 7 | +5v  
 8 | Gnd  
 9 | Button 2 (R)  
-<figcaption role="textbox" aria-multiline="true" aria-label="Table caption text" class="block-editor-rich-text__editable wp-element-caption rich-text" contenteditable="true" style="box-sizing: border-box; color: rgb(102, 102, 102); font-size: 13px; text-align: left; font-family: Georgia, serif; margin-bottom: 1.625em; max-width: calc(100% - 18px); padding: 3px 0px 5px 40px; position: relative; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 300; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; white-space: pre-wrap; min-width: 1px;">﻿</figcaption><!--EndFragment-->
-</body>
-</html>
 
 # Mac Classic Mouse pinout*
 ![image](https://user-images.githubusercontent.com/18539931/213541349-dd54cb23-099d-41b3-b281-97ad4ede2b95.png)
-<html>
-<body>
-<!--StartFragment-->
 
 PIN | FUNCTION  
 -- | --
@@ -60,9 +45,7 @@ PIN | FUNCTION  
 7 | Button  
 8 | Y2-Pulse  
 9 | Y1-Pulse  
-<figcaption role="textbox" aria-multiline="true" aria-label="Table caption text" class="block-editor-rich-text__editable wp-element-caption rich-text" contenteditable="true" style="box-sizing: border-box; color: rgb(102, 102, 102); font-size: 13px; text-align: left; font-family: Georgia, serif; margin-bottom: 1.625em; max-width: calc(100% - 18px); padding: 3px 0px 5px 40px; position: relative; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 300; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; white-space: pre-wrap; min-width: 1px;">﻿</figcaption><!--EndFragment-->
-</body>
-</html>
+
 *Need a D-SUB 9 gender changer to operate
 
 # Theory of operation
