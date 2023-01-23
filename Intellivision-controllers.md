@@ -2,17 +2,17 @@
 # Pinout of Intellivision controller (Mattel original)
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
 
-PIN | FUNCTION  
+PIN | NAME  
 -- | --
-1 | Row1  
-2 | Disk2/Row2  
-3 | Row3  
-4 | Row4  
-5 | Disk1/Gnd  
-6 | Column1  
-7 | Column2  
-8 | Column3  
-9 | Disc Button  
+1 | Brown Row1  
+2 | Orange Disk2/Row2  
+3 | Grey Row3  
+4 | Black Row4  
+5 | Red (Ground) Disk1/Gnd  
+6 | Yellow Column1  
+7 | Blue Column2  
+8 | White Column3  
+9 | Green Disc Button  
 
 # Pinout of Intellivision Flashback controller (AT Games version)
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
