@@ -34,7 +34,7 @@ PIN | FUNCTION  
 ## Principle of operation
 This controller is using a diode operated Gray code encoding of button inputs. This shrinks needed wires to 7 for a total of 18 input combination. See schematic below. This is a cleaver way of building a simple IC free controller while limiting number of wires.
 
-There are two control pins that "split" the controller in two sub-controllers. 
+There are two control pins that splits the controller in two sub-controllers. 
 - First sub controller is selected when pin 5 (green) is high and pin 8 (grey) is low. Pin 1 to 4 are the joystick directions in negative logic, pin 6 is left fire and pin 7 is the A sensor of the roller/spinner.
 - Second sub controller is selected when pin 5 (green) is low and pin 8 (grey) is high. Pin 1 to 4 are representing the Keypad Gray code in negative logic (see schematic), pin 6 is right fire and pin 7 is the B sensor of the roller/spinner.
 
