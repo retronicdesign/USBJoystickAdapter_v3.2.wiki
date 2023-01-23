@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/18539931/210285524-12507467-5239-4ea0-8841-c1c88702ece4.png)
 
-## Pinout of ColecoVision controllers
+# Pinout of ColecoVision controllers
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
 
 PIN | FUNCTION  
@@ -15,7 +15,7 @@ PIN | FUNCTION  
 8 | Select sub-controller 1, active low (grey)  
 9 | Spinner/ Roller Quadrature B (Super Action controller)  
 
-## Pinout of ColecoVision Flashback controllers
+# Pinout of ColecoVision Flashback controllers
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
 * Note that the flashback edition of this controller only have a different pinout but keeps the same internal circuitry as the original ones.
 
@@ -40,14 +40,14 @@ There are two control pins that splits the controller in two sub-controllers:
 
 As an example, if you press `*` when sub controller 2 is selected, you will see pin 2 and 4 go low. 
 
-## The Coleco Super Action controller
+# The Coleco Super Action controller
 ![image](https://user-images.githubusercontent.com/18539931/210288021-32a2b966-a185-4630-86a4-c24c566221ca.png)
 
 The Coleco Super Action controller added two buttons and a spinner to the original controller. Using pin 7 and pin 9 as a [quadrature two-input A-B](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Amiga,-Atari-and-Mac-Classic-Mouse#theory-of-operation) for the spinner and another combination of diodes for purple and blue triggers.  Note that on this controller, arm button is now yellow fire and fire button is red fire button.
 
-# Gray code for purple and blue fire
+## Gray code for purple and blue fire
 - Purpule fire is 1101  
 - Blue fire is 1011
 
-## Schematic of a Coleco Vision controller
+# Schematic of a Coleco Vision controller
 ![image](https://user-images.githubusercontent.com/18539931/210285570-0ba91526-7285-4ba8-8bcd-4314bcf7ce86.png)
