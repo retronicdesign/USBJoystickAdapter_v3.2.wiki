@@ -48,6 +48,7 @@ This controller is using a diode operated Gray code encoding of button inputs. T
 There are two control pins that "split" the controller in two sub-controllers. 
 - First sub controller is selected when pin 5 (green) is high and pin 8 (grey) is low. Pin 1 to 4 are the joystick directions in negative logic, pin 6 is left fire and pin 7 is the A sensor of the roller/spinner.
 - Second sub controller is selected when pin 5 (green) is low and pin 8 (grey) is high. Pin 1 to 4 are representing the Keypad Gray code in negative logic (see schematic), pin 6 is right fire and pin 7 is the B sensor of the roller/spinner.
+
 As an example, if you press `*` when sub controller 2 is selected, you will see pin 2 and 4 go low. 
 
 ## The Coleco Super Action controller
