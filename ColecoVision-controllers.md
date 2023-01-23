@@ -45,5 +45,9 @@ As an example, if you press `*` when sub controller 2 is selected, you will see 
 
 The Coleco Super Action controller added two buttons and a spinner to the original controller. Using pin 7 and pin 9 as a [quadrature two-input A-B](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Amiga,-Atari-and-Mac-Classic-Mouse#theory-of-operation) for the spinner and another combination of diodes for purple and blue triggers.  Note that on this controller, arm button is now yellow fire and fire button is red fire button.
 
+# Gray code for purple and blue fire
+- Purpule fire is 1101  
+- Blue fire is 1011
+
 ## Schematic of a Coleco Vision controller
 ![image](https://user-images.githubusercontent.com/18539931/210285570-0ba91526-7285-4ba8-8bcd-4314bcf7ce86.png)
