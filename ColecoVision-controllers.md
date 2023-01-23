@@ -17,7 +17,7 @@ PIN | FUNCTION  
 
 ## Pinout of ColecoVision Flashback controllers
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
-* Note that the flashback edition of this controller only have a different pinout but keeps the same internal circuitry.
+* Note that the flashback edition of this controller only have a different pinout but keeps the same internal circuitry as the original ones.
 
 PIN | FUNCTION  
 -- | --
