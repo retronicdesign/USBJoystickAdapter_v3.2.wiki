@@ -46,10 +46,19 @@ PIN | FUNCTION  
 9 | Disc Button  
 
 # Principle of operation
-This controller is using a diode operated Gray code encoding for its inputs. This shrinks needed wires to 8(+1) for a total of 31 input combination. See table below. This is a cleaver way of building a simple IC free controller while limiting number of wires. Note that the hardware lend also unofficial key combinations that can be decoded with specifically designed emulators. [JzIntv](http://intellivision.us/intvgames/jzintv/jzintv.php) is one of them.
+This controller is using a diode operated Gray code encoding for its inputs. This shrinks needed wires to 8(+1) for a total of 31 input combination. See table below. This is a cleaver way of building a simple IC free controller while limiting number of wires. 
+
+Note that the hardware lend also unofficial key combinations that can be decoded with specifically designed emulators. [JzIntv](http://intellivision.us/intvgames/jzintv/jzintv.php) is one of them.
 
 Pin 5 is the ground and the rest of the pins are readed through the decoding scheme. Note that input pins has to be weak pulled-up to vcc. Output logic is negative.
 
+* Unlikely to other controllers/ joysticks, this controller has 16 directions instead of 8. Top Gray code of the table illustrate thoses combinations (D1 to D16). 
+* Second "K" section are the keyboard buttons
+* Third "S" section are the side buttons
+
+Intellivision 1 and Intellivision 2 controllers uses the same pinout/ reading scheme.
+
+# Intellivision controller decoding table
 ![image](https://user-images.githubusercontent.com/18539931/214149885-c82f39d7-d697-47f0-b46d-547d0f8f5487.png)
 ![image](https://user-images.githubusercontent.com/18539931/214149950-45129a33-7d90-45cf-857c-82286963d121.png)
 
