@@ -46,5 +46,6 @@ PIN | FUNCTION  
 9 | Disc Button  
 
 ![image](https://user-images.githubusercontent.com/18539931/214149885-c82f39d7-d697-47f0-b46d-547d0f8f5487.png)
+![image](https://user-images.githubusercontent.com/18539931/214149950-45129a33-7d90-45cf-857c-82286963d121.png)
 
 
