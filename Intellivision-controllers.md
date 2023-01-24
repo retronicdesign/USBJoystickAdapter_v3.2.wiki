@@ -5,30 +5,30 @@
 
 PIN | NAME  
 -- | --
-1 | ![image](https://placehold.co/15x15/8b4513/8b4513.png) Brown "Row1"  
-2 | ![image](https://placehold.co/15x15/ffa500/ffa500.png) Orange "Disk2/Row2"  
-3 | ![image](https://placehold.co/15x15/808080/808080.png) Grey "Row3"  
-4 | ![image](https://placehold.co/15x15/000000/000000.png) Black "Row4"  
-5 | ![image](https://placehold.co/15x15/FF0000/FF0000.png) Red (Ground) "Disk1/Gnd"  
-6 | ![image](https://placehold.co/15x15/FFFF00/FFFF00.png) Yellow "Column1"  
-7 | ![image](https://placehold.co/15x15/0000FF/0000FF.png) Blue "Column2"  
-8 | ![image](https://placehold.co/15x15/FFFFFF/FFFFFF.png) White "Column3"  
-9 | ![image](https://placehold.co/15x15/00FF00/00FF00.png) Green "Disc Button"  
+1 | ![image](https://placehold.co/15x15/8b4513/8b4513.png) Row1  
+2 | ![image](https://placehold.co/15x15/ffa500/ffa500.png) Disk2/Row2  
+3 | ![image](https://placehold.co/15x15/808080/808080.png) Row3  
+4 | ![image](https://placehold.co/15x15/000000/000000.png) Row4  
+5 | ![image](https://placehold.co/15x15/FF0000/FF0000.png) Disk1/Ground  
+6 | ![image](https://placehold.co/15x15/FFFF00/FFFF00.png) Column1  
+7 | ![image](https://placehold.co/15x15/0000FF/0000FF.png) Column2  
+8 | ![image](https://placehold.co/15x15/FFFFFF/FFFFFF.png) Column3  
+9 | ![image](https://placehold.co/15x15/00FF00/00FF00.png) Disc Button  
 
 # Pinout of Intellivision Flashback controller (AT Games version)
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
 
 PIN | FUNCTION  
 -- | --
-1 | Black "Row4"  
-2 | Yellow "Column1"  
-3 | Red "Disk1/Gnd"  
-4 | Orange "Disk2/Row2"  
-5 | Green "Disk Button"  
-6 | White "Column3"  
-7 | Blue "Column2"  
-8 | Grey "Row3"  
-9 | Brown "Row1"  
+1 | ![image](https://placehold.co/15x15/000000/000000.png) Row4  
+2 | ![image](https://placehold.co/15x15/FFFF00/FFFF00.png) Column1  
+3 | ![image](https://placehold.co/15x15/FF0000/FF0000.png) Disk1/Ground  
+4 | ![image](https://placehold.co/15x15/ffa500/ffa500.png) Disk2/Row2  
+5 | ![image](https://placehold.co/15x15/00FF00/00FF00.png) Disc Button
+6 | ![image](https://placehold.co/15x15/FFFFFF/FFFFFF.png) Column3  
+7 | ![image](https://placehold.co/15x15/0000FF/0000FF.png) Column2  
+8 | ![image](https://placehold.co/15x15/808080/808080.png) Row3  
+9 | ![image](https://placehold.co/15x15/8b4513/8b4513.png) Row1  
 
 # Pinout of Intellivision Flashback controller (Dollar General version)
 ![image](https://user-images.githubusercontent.com/18539931/209577270-55b55127-8072-48f5-a07c-bdf7477a049b.png)
