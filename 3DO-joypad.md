@@ -47,3 +47,5 @@ Where:
 - X = Stop
 - RT = Right Shoulder
 - LT = Left Shoulder
+
+Note that there are other peripherials like a mouse and a flight stick but they were not implemented in out firmware.
