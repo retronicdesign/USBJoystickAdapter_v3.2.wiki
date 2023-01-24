@@ -37,11 +37,11 @@ Function | 1 | 0 | 0 | D | U | R | L | A | B | C | P | X | RT | LT | 0 | 0
 
 Note: 
 - 1 or 0 are fixed bits.
-- D = Jopypad Down
-- U = Joypad Up
-- R = Jopypad Right
-- L = Joypad Left
-- A,B,C are Joypad corresponding buttons
+- D = Down
+- U = Up
+- R = Right
+- L = Left
+- A,B,C are corresponding buttons
 - P = Play/Pause
 - X = Stop
 - RT = Right Shoulder
