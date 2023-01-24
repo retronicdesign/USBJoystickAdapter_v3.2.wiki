@@ -16,7 +16,7 @@ Click on each device to learn how we implemented them!
  
 Please see our [binary section](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/releases) to download .HEX files to flash your adapters with proper functionality.
 
-- 3DO joypad
+- [3DO joypad](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/3DO-joypad)
 - [Amiga Mouse](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Amiga,-Atari-and-Mac-Classic-Mouse)
 - Amstrad CPC joysticks
 - Apple2 joystick *with gender changer
