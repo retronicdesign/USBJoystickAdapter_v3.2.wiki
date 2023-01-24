@@ -24,6 +24,7 @@ Digital joysticks are the simpliest type of controllers. They rely on closing an
 As simple as it gets, here is the original schematic of the Atari 2600 joystick, circa 1982. 
 Inside the casing, the control stick is on a pivot with 4 fingers (up, down, left, right) that presses corresponding 4 mechanical buttons, lending 8 different positions. A fire/action button is also provided atop of the casing. Modern digital joystick was born.
 ![image](https://user-images.githubusercontent.com/18539931/214397247-3db6b165-bd4f-4c17-b101-661fd72bd17e.png)
+
 Atari's US Patent document of 1982
 
 
