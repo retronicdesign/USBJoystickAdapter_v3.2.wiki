@@ -27,6 +27,7 @@ Inside the casing, the control stick is on a pivot with 4 fingers (up, down, lef
 
 Atari's US Patent document of 1982
 
+# Commodore, Amiga and Clone Atari compatible joysticks
 
-
+Clone joysticks appeared simultaneously with the Atari 2600 joystick for many other consoles and computers. In fact, it was the most utilized standard for the D-SUB 9 connector. This may also be because the Atari joystick was everything but ergonomic. Many clones were well designed and "carpal tunnel friendly"! ;) Despite the standard never mentionned more than one fire button, secondary and some tertiary fire buttons appeared on the two mostly unused pins for paddles. Many computers and consoles manufacturers found a way to read theses pins by software.
 
