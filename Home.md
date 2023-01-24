@@ -36,8 +36,8 @@ Please see our [binary section](https://github.com/retronicdesign/USBJoystickAda
 - [CD32 gamepad](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/Commodore-CD32-gamepad)
 - CD32 gamepad *for A500 mini
 - Coleco Gemini controller
-- [Coleco Flashback controller](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/ColecoVision-controllers)
-- [Coleco Vision controller](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/ColecoVision-controllers)
+- [ColecoVision / ADAM controller](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/ColecoVision-controllers)
+- [ColecoVision Flashback controller](https://github.com/retronicdesign/USBJoystickAdapter_v3.2/wiki/ColecoVision-controllers)
 - Fairchild channel F controller
 - Famiclone joypad
 - FM Towns Marty joystick
