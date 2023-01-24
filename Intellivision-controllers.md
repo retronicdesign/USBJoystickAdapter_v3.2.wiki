@@ -48,4 +48,9 @@ Intellivision 1 and Intellivision 2 controllers uses the same pinout/ reading sc
 ![image](https://user-images.githubusercontent.com/18539931/214149885-c82f39d7-d697-47f0-b46d-547d0f8f5487.png)
 ![image](https://user-images.githubusercontent.com/18539931/214149950-45129a33-7d90-45cf-857c-82286963d121.png)
 
+# Internal picture of the controller
+
+This controller construction is relatively simple. It's built of two sheets of mylar PCB with an isolating sheet of plastic in between. Whenever a button is pressed, it makes a contact between two points on each sheet of mylar, closing a circuit that can be decoded.
+
+![image](https://user-images.githubusercontent.com/18539931/214195041-3c8cb69b-fa99-484a-b6bf-39c29b783e07.png)
 
